@@ -4,12 +4,13 @@ Welcome to Insomnia wiki!
 ## Useful Links 🔗
 
 - [Changelog](https://insomnia.rest/changelog)
-- [App Download](https://insomnia.rest/download)
-- [Documentation and Support](https://support.insomnia.rests)
+- [Download](https://insomnia.rest/download)
+- [Getting Started Guide](https://support.insomnia.rest/article/11-getting-started)
 
 
-## Communities/Support 🤗
+## Community and Support 🤗
 
-- [GitHub Issues](https://github.com/kong/insomnia/issues) for bugs, feature requests
-- [Slack](https://chat.insomnia.rest) for short questions and less-relevant discussions
-- [Twitter](https://twitter.com/getinsomnia)
+- [GitHub Issues](https://github.com/kong/insomnia/issues) – bugs, feature requests
+- [Documentation](https://support.insomnia.rest) – instructions and guides 
+- [Slack Group](https://chat.insomnia.rest) – short questions and discussion
+- [@GetInsomnia Twitter](https://twitter.com/getinsomnia) – anything, really
