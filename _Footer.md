@@ -1,1 +1,1 @@
-© 2016 Floating Keyboard Software. Suite 219, 770 Fisgard St, Victoria BC, Canada
+© 2019 Kong, Inc.
