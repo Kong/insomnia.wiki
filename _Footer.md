@@ -1,1 +1,1 @@
-© 2019 Kong, Inc.
+© 2020 Kong, Inc.
